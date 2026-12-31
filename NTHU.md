@@ -209,6 +209,14 @@
 | 期末筆試           | 1 次                             | 20%        |
 | 其他               | 參與、出缺席、小考、隨堂考       | 50%        |
 
+### FL201212 | **張嘉芬** | 初級日語二，Beginning Japanese II
+  > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgCiOl8B4VHPTp5w1FhwufxkAQ2posnqWT57TTujlV-6Xnk?e=maZgAC) | ==用 沒有 Not Using Any== **[name=xs]**
+  - 會點名
+  - 超 chill
+  - 話劇好玩
+
+  
+  
 # GE
 ### GE117300 | 侍建宇 | 中亞國際關係 Central Asia: Politics and Society and Contested Powers
 - **社會科學領域 Elective GE course: Social Sciences**
