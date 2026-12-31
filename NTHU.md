@@ -150,7 +150,20 @@
 | 作業 | n | 20 |
 | 期中 | 1 | 40 |
 | 期末 | 1 | 40 |
-  
+
+### CS410002 | **黃稚存** | 計算機結構，Computer Architecture
+  > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgDvhR4boQDuS6-JQrUNuG3cAckJikcDFqoF--lqOpmAi6w?e=hCTxYO) | ==用 eeclass== **[name=xs]**
+  - 不會點名
+  - 作業可以先等別人踩雷後再用，我有一次因為 spec 改了 3 次作業
+  - AndeSight & Ripes 最高
+
+  | 作業 / 考試 | 次數     | 總成績佔比  |
+|-----------|----------|-----------|
+| 作業 | 5 | 35 |
+| 期中 | 1 | 25 |
+| 期末 | 1 | 30 |
+| 小考＋出席 | 5 | 10 |
+
 ### CS446100 | **黃慶育** | 軟體工程，Software Engineering
   > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgB1lPpgyRaRT5f9Br3Q-FjtATL7OP1p6-j0ysuTF20KK5g?e=Pal9cO) | ==用 eeclass== **[name=xs]**
   - 會點名
