@@ -8,6 +8,7 @@
 - [GE](#GE)
 - [GEC](#GEC)
 - [HSS](#HSS)
+- [IIS](#IIS)
 - [LANG](#LANG)
 - [MATH](#MATH)
 - [PE](#PE)
@@ -319,6 +320,22 @@
 
 
 - **人文學領域 Elective GE course: Humanities**
+
+# IIS
+### IIS500900 | **陳昱圻** | 密碼學設計與分析，Cryptography Design and Analysis
+  > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgAb6YAR5J9URo4lgr0Nj0YrAUP6cjaZzuvlhxqHlAK5BoE?e=gYeWZn) | ==用 eeclass== **[name=xs]**
+  - 不會點名
+  - 只有考試要到，其餘時間可以當作空的
+  - 會在學期初給完整學期的影片
+  - 開書考 xD
+
+  | 作業 / 考試 | 次數     | 總成績佔比  |
+|-----------|----------|-----------|
+| Quiz | 2 | ~16 |
+| 期中 | 1 | ~20 |
+| 期末 | 1 | ~20 |
+| 小組報告 | 1 | 30 |
+  
 
 # LANG
 ### LANG101013 | 劉美慈 | 中高級英文一 Upper-Intermediate English I
