@@ -151,6 +151,18 @@
 | 期中 | 1 | 40 |
 | 期末 | 1 | 40 |
 
+### CS342400 | **周志遠** | 基礎高效能計算叢集電腦實務，Fundamental High Performance Computing Cluster Practice
+  > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgDmOsetBR3vSJNtr8T_lyakAVbFPmKVVE1cvz_DvvA4bOY?e=XrmbEm) | ==用 eeclass== **[name=xs]**
+  - 不會點名
+  - 小累
+  - 如果要加入清大叢集團隊，要上這堂課ㄛ
+
+  | 作業 / 考試 | 次數     | 總成績佔比  |
+|-----------|----------|-----------|
+| 作業 | n | 40 |
+| 課堂表現 | - | 30 |
+| 期末計畫/競賽 | 1 | 30 |
+  
 ### CS410002 | **黃稚存** | 計算機結構，Computer Architecture
   > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgDvhR4boQDuS6-JQrUNuG3cAckJikcDFqoF--lqOpmAi6w?e=hCTxYO) | ==用 eeclass== **[name=xs]**
   - 不會點名
