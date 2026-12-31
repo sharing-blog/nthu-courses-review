@@ -150,7 +150,7 @@
 | 作業 | n | 20 |
 | 期中 | 1 | 40 |
 | 期末 | 1 | 40 |
-  
+
 ### CS410002 | **黃稚存** | 計算機結構，Computer Architecture
   > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgDvhR4boQDuS6-JQrUNuG3cAckJikcDFqoF--lqOpmAi6w?e=hCTxYO) | ==用 eeclass== **[name=xs]**
   - 不會點名
@@ -163,6 +163,21 @@
 | 期中 | 1 | 25 |
 | 期末 | 1 | 30 |
 | 小考＋出席 | 5 | 10 |
+
+### CS446100 | **黃慶育** | 軟體工程，Software Engineering
+  > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgB1lPpgyRaRT5f9Br3Q-FjtATL7OP1p6-j0ysuTF20KK5g?e=Pal9cO) | ==用 eeclass== **[name=xs]**
+  - 會點名
+  - “我們是大清帝國” - cyhuang
+  - 企業參訪去 Google，頂級
+  - 作業好像是根據字數評分，記得寫多一些
+  - 老師很幽默
+  - 期末訪問可以學很多
+
+  | 作業 / 考試 | 次數     | 總成績佔比  |
+|-----------|----------|-----------|
+| 作業 | 4 | 40 |
+| 期中 | 1 | 30 |
+| 期末報告 | 1 | 30 |
   
 # EECS
 ### EECS121000 | 周百祥 | Python語言程式入門 Introduction to Programming in Python
