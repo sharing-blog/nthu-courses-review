@@ -138,6 +138,18 @@
 | 期中專題 | 1 | 20 |
 | 期末專題 | 1 | 40 |
   
+### CS333202 | **李端興** | 機率，Probability
+  > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/IgDecEA3rvwxTLMQBqk4vCVJAe80KkAUFg4kcYls6XNwtP0?e=jSsRxt) | ==用 eLearn== **[name=xs]**
+  - 不會點名
+  - 老師愛運動
+  - 考試有一半會是從練習出
+
+  | 作業 / 考試 | 次數     | 總成績佔比  |
+|-----------|----------|-----------|
+| 作業 | n | 20 |
+| 期中 | 1 | 40 |
+| 期末 | 1 | 40 |
+  
 # EECS
 ### EECS121000 | 周百祥 | Python語言程式入門 Introduction to Programming in Python
 > [資源連結](https://365nthu-my.sharepoint.com/:f:/g/personal/113062362_office365_nthu_edu_tw/Eq6_w6h1trZEqlFyS_dXAggBh1f7oK42LuNuT3ZkQxTIuQ?e=zlaXfc) | ==用 eeclass && 清大磨課師 MOOCS==  **[name=xs]**
